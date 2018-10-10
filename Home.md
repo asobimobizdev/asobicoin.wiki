@@ -14,3 +14,4 @@ Welcome to the asobicoin wiki!
 11. Enter the gas price
 12. Confirm the transaction in MetaMask
 13. Send the etherscan.io link to the receiver.
+14. Select a different account in MetaMask.
