@@ -1,7 +1,7 @@
 Welcome to the asobicoin wiki!
 # How to mint tokens
 
-1. Load the __contract owner account__ at `0xa1bf46b7ff6ca593a35c75f9fcaab4861a2a9ccd` in MetaMask.
+1. Load the __contract owner account__ at `0xa1bF46B7FF6ca593a35C75F9FCAaB4861A2A9CCd` in MetaMask.
 2. Connect to the __Main Network__ in MetaMask.
 3. Verify the receiver address is in the __check-summed format__ ([EIP-55](https://github.com/ethereum/EIPs/blob/master/EIPS/eip-55.md)).
 4. Verify the __amount of ABX__ the receiver wants to receive.
